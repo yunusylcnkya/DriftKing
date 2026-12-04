@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 245959521}
   - component: {fileID: 245959523}
   - component: {fileID: 245959522}
+  - component: {fileID: 245959524}
   m_Layer: 5
   m_Name: LogoText
   m_TagString: Untagged
@@ -178,8 +179,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Drift Zone
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -256,6 +257,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 245959520}
   m_CullTransparentMesh: 1
+--- !u!114 &245959524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 245959520}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce7f31453bd09f4995f5508b381d33c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DriftGame.Frontend::DriftGame.Frontend.ThemedGraphic
+  theme: {fileID: 11400000, guid: f27fcec161940e54190766814ed29ada, type: 2}
+  role: 2
 --- !u!1 &495103111
 GameObject:
   m_ObjectHideFlags: 0
@@ -267,6 +282,7 @@ GameObject:
   - component: {fileID: 495103112}
   - component: {fileID: 495103114}
   - component: {fileID: 495103113}
+  - component: {fileID: 495103115}
   m_Layer: 5
   m_Name: Background
   m_TagString: Untagged
@@ -306,7 +322,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.09803922, g: 0.105882354, b: 0.1254902, a: 1}
+  m_Color: {r: 0.08, g: 0.08, b: 0.1, a: 0.85}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -331,6 +347,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 495103111}
   m_CullTransparentMesh: 1
+--- !u!114 &495103115
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 495103111}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce7f31453bd09f4995f5508b381d33c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DriftGame.Frontend::DriftGame.Frontend.ThemedGraphic
+  theme: {fileID: 11400000, guid: f27fcec161940e54190766814ed29ada, type: 2}
+  role: 1
 --- !u!1 &904315307
 GameObject:
   m_ObjectHideFlags: 0
@@ -605,6 +635,7 @@ GameObject:
   - component: {fileID: 1835479160}
   - component: {fileID: 1835479162}
   - component: {fileID: 1835479161}
+  - component: {fileID: 1835479163}
   m_Layer: 5
   m_Name: LoadingText
   m_TagString: Untagged
@@ -653,8 +684,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Garaj haz\u0131rlan\u0131yor\u2026"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -731,6 +762,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1835479159}
   m_CullTransparentMesh: 1
+--- !u!114 &1835479163
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1835479159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce7f31453bd09f4995f5508b381d33c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DriftGame.Frontend::DriftGame.Frontend.ThemedGraphic
+  theme: {fileID: 11400000, guid: f27fcec161940e54190766814ed29ada, type: 2}
+  role: 2
 --- !u!1 &2073277650
 GameObject:
   m_ObjectHideFlags: 0
