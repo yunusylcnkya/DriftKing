@@ -2,6 +2,8 @@ using UnityEngine;
 
 namespace DriftGame.Frontend
 {
+    public enum ThemeColorRole { Primary, Surface, TextMain, TextMuted, Locked }
+
     [CreateAssetMenu(menuName = "Drift Game/UI Theme", fileName = "UITheme")]
     public sealed class UITheme : ScriptableObject
     {
@@ -12,10 +14,17 @@ namespace DriftGame.Frontend
         [SerializeField] private Color textMuted = new Color(1f, 1f, 1f, 0.6f);
         [SerializeField] private Color locked = new Color(0.5f, 0.5f, 0.55f);
 
-        public Color Primary => primary;
-        public Color Surface => surface;
-        public Color TextMain => textMain;
-        public Color TextMuted => textMuted;
-        public Color Locked => locked;
+        public Color Get(ThemeColorRole role)
+        {
+            switch (role)
+            {
+                case ThemeColorRole.Primary: return primary;
+                case ThemeColorRole.Surface: return surface;
+                case ThemeColorRole.TextMain: return textMain;
+                case ThemeColorRole.TextMuted: return textMuted;
+                case ThemeColorRole.Locked: return locked;
+                default: return Color.magenta; // eksik rol göze batsın
+            }
+        }
     }
 }

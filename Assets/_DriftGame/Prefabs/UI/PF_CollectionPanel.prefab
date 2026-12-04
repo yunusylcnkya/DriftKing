@@ -197,6 +197,7 @@ GameObject:
   - component: {fileID: 30100011}
   - component: {fileID: 30100012}
   - component: {fileID: 30100013}
+  - component: {fileID: 6484796033622286867}
   m_Layer: 5
   m_Name: TitleText
   m_TagString: Untagged
@@ -253,15 +254,15 @@ MonoBehaviour:
       m_Calls: []
   m_text: '#001  BBW30 UP'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4282563839
-  m_fontColor: {r: 1, g: 0.7372549, b: 0.25882354, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -323,6 +324,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &6484796033622286867
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 30100010}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce7f31453bd09f4995f5508b381d33c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DriftGame.Frontend::DriftGame.Frontend.ThemedGraphic
+  theme: {fileID: 11400000, guid: f27fcec161940e54190766814ed29ada, type: 2}
+  role: 2
 --- !u!1 &30100014
 GameObject:
   m_ObjectHideFlags: 0
@@ -760,6 +775,7 @@ GameObject:
   - component: {fileID: 30100031}
   - component: {fileID: 30100032}
   - component: {fileID: 30100033}
+  - component: {fileID: 6011810540539536609}
   m_Layer: 5
   m_Name: Fill
   m_TagString: Untagged
@@ -807,7 +823,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.7372549, b: 0.25882354, a: 1}
+  m_Color: {r: 1, g: 0.35, b: 0.1, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -824,6 +840,20 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &6011810540539536609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 30100030}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce7f31453bd09f4995f5508b381d33c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DriftGame.Frontend::DriftGame.Frontend.ThemedGraphic
+  theme: {fileID: 11400000, guid: f27fcec161940e54190766814ed29ada, type: 2}
+  role: 0
 --- !u!1 &30100034
 GameObject:
   m_ObjectHideFlags: 0
@@ -1085,6 +1115,7 @@ GameObject:
   - component: {fileID: 30100045}
   - component: {fileID: 30100046}
   - component: {fileID: 30100047}
+  - component: {fileID: 192779917081209319}
   m_Layer: 5
   m_Name: Fill
   m_TagString: Untagged
@@ -1132,7 +1163,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.7372549, b: 0.25882354, a: 1}
+  m_Color: {r: 1, g: 0.35, b: 0.1, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1149,6 +1180,20 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &192779917081209319
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 30100044}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce7f31453bd09f4995f5508b381d33c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DriftGame.Frontend::DriftGame.Frontend.ThemedGraphic
+  theme: {fileID: 11400000, guid: f27fcec161940e54190766814ed29ada, type: 2}
+  role: 0
 --- !u!1 &30100048
 GameObject:
   m_ObjectHideFlags: 0
@@ -1410,6 +1455,7 @@ GameObject:
   - component: {fileID: 30100059}
   - component: {fileID: 30100060}
   - component: {fileID: 30100061}
+  - component: {fileID: 8318546621183660053}
   m_Layer: 5
   m_Name: Fill
   m_TagString: Untagged
@@ -1457,7 +1503,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.7372549, b: 0.25882354, a: 1}
+  m_Color: {r: 1, g: 0.35, b: 0.1, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1474,6 +1520,20 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &8318546621183660053
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 30100058}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce7f31453bd09f4995f5508b381d33c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DriftGame.Frontend::DriftGame.Frontend.ThemedGraphic
+  theme: {fileID: 11400000, guid: f27fcec161940e54190766814ed29ada, type: 2}
+  role: 0
 --- !u!1 &30100062
 GameObject:
   m_ObjectHideFlags: 0
@@ -1735,6 +1795,7 @@ GameObject:
   - component: {fileID: 30100073}
   - component: {fileID: 30100074}
   - component: {fileID: 30100075}
+  - component: {fileID: 1463094782674954936}
   m_Layer: 5
   m_Name: Fill
   m_TagString: Untagged
@@ -1782,7 +1843,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.7372549, b: 0.25882354, a: 1}
+  m_Color: {r: 1, g: 0.35, b: 0.1, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1799,6 +1860,20 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &1463094782674954936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 30100072}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce7f31453bd09f4995f5508b381d33c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DriftGame.Frontend::DriftGame.Frontend.ThemedGraphic
+  theme: {fileID: 11400000, guid: f27fcec161940e54190766814ed29ada, type: 2}
+  role: 0
 --- !u!1 &30100076
 GameObject:
   m_ObjectHideFlags: 0
@@ -1990,8 +2065,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\u0131ncele\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2332,6 +2407,7 @@ GameObject:
   - component: {fileID: 30100095}
   - component: {fileID: 30100096}
   - component: {fileID: 30100097}
+  - component: {fileID: 8485032906051296496}
   m_Layer: 5
   m_Name: CounterText
   m_TagString: Untagged
@@ -2388,15 +2464,15 @@ MonoBehaviour:
       m_Calls: []
   m_text: 1/1
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4282563839
-  m_fontColor: {r: 1, g: 0.7372549, b: 0.25882354, a: 1}
+    rgba: 2583691263
+  m_fontColor: {r: 1, g: 1, b: 1, a: 0.6}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -2458,6 +2534,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &8485032906051296496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 30100094}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce7f31453bd09f4995f5508b381d33c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DriftGame.Frontend::DriftGame.Frontend.ThemedGraphic
+  theme: {fileID: 11400000, guid: f27fcec161940e54190766814ed29ada, type: 2}
+  role: 3
 --- !u!1 &30100098
 GameObject:
   m_ObjectHideFlags: 0
@@ -2470,6 +2560,7 @@ GameObject:
   - component: {fileID: 30100100}
   - component: {fileID: 30100101}
   - component: {fileID: 30100102}
+  - component: {fileID: 9216042105943725304}
   m_Layer: 5
   m_Name: FilterButton
   m_TagString: Untagged
@@ -2518,7 +2609,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DriftGame.Frontend.SlantedButtonGraphic
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0.35, b: 0.1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2582,6 +2673,20 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &9216042105943725304
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 30100098}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce7f31453bd09f4995f5508b381d33c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DriftGame.Frontend::DriftGame.Frontend.ThemedGraphic
+  theme: {fileID: 11400000, guid: f27fcec161940e54190766814ed29ada, type: 2}
+  role: 0
 --- !u!1 &30100103
 GameObject:
   m_ObjectHideFlags: 0
@@ -2593,6 +2698,7 @@ GameObject:
   - component: {fileID: 30100104}
   - component: {fileID: 30100105}
   - component: {fileID: 30100106}
+  - component: {fileID: 2987255963238285165}
   m_Layer: 5
   m_Name: Label
   m_TagString: Untagged
@@ -2649,15 +2755,15 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Filtre \xB7 T\xFCm\xFC"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4280687895
-  m_fontColor: {r: 0.09, g: 0.1137, b: 0.15, a: 1}
+    rgba: 2583691263
+  m_fontColor: {r: 1, g: 1, b: 1, a: 0.6}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -2719,6 +2825,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &2987255963238285165
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 30100103}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce7f31453bd09f4995f5508b381d33c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DriftGame.Frontend::DriftGame.Frontend.ThemedGraphic
+  theme: {fileID: 11400000, guid: f27fcec161940e54190766814ed29ada, type: 2}
+  role: 3
 --- !u!1 &30100107
 GameObject:
   m_ObjectHideFlags: 0
@@ -2731,6 +2851,7 @@ GameObject:
   - component: {fileID: 30100109}
   - component: {fileID: 30100110}
   - component: {fileID: 30100111}
+  - component: {fileID: 5459127614214827779}
   m_Layer: 5
   m_Name: SortButton
   m_TagString: Untagged
@@ -2779,7 +2900,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DriftGame.Frontend.SlantedButtonGraphic
   m_Material: {fileID: 0}
-  m_Color: {r: 0.87, g: 0.9, b: 0.94, a: 1}
+  m_Color: {r: 1, g: 0.35, b: 0.1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2843,6 +2964,20 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &5459127614214827779
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 30100107}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce7f31453bd09f4995f5508b381d33c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DriftGame.Frontend::DriftGame.Frontend.ThemedGraphic
+  theme: {fileID: 11400000, guid: f27fcec161940e54190766814ed29ada, type: 2}
+  role: 0
 --- !u!1 &30100112
 GameObject:
   m_ObjectHideFlags: 0
@@ -2854,6 +2989,7 @@ GameObject:
   - component: {fileID: 30100113}
   - component: {fileID: 30100114}
   - component: {fileID: 30100115}
+  - component: {fileID: 1029895482850350004}
   m_Layer: 5
   m_Name: Label
   m_TagString: Untagged
@@ -2910,15 +3046,15 @@ MonoBehaviour:
       m_Calls: []
   m_text: "S\u0131ra \xB7 Numara"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4280687895
-  m_fontColor: {r: 0.09, g: 0.1137, b: 0.15, a: 1}
+    rgba: 2583691263
+  m_fontColor: {r: 1, g: 1, b: 1, a: 0.6}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -2935,7 +3071,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 34
+  m_fontSize: 32.65
   m_fontSizeBase: 34
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -2980,6 +3116,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &1029895482850350004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 30100112}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce7f31453bd09f4995f5508b381d33c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DriftGame.Frontend::DriftGame.Frontend.ThemedGraphic
+  theme: {fileID: 11400000, guid: f27fcec161940e54190766814ed29ada, type: 2}
+  role: 3
 --- !u!1 &30100116
 GameObject:
   m_ObjectHideFlags: 0
