@@ -17,7 +17,8 @@ namespace DriftGame.Frontend
         [Header("Vehicle card")]
         [SerializeField] private GameObject vehicleCard;
         [SerializeField] private TMP_Text titleText;
-        [SerializeField] private TMP_Text statusText;
+
+        [SerializeField] private VehicleStatusLabel statusLabel;
         [SerializeField] private TMP_Text counterText;
         [SerializeField] private RectTransform speedFill;
         [SerializeField] private RectTransform accelerationFill;
@@ -46,7 +47,7 @@ namespace DriftGame.Frontend
         private void OnEnable()
         {
             if (collection == null || collectionBackButton == null || vehicleCard == null
-                || titleText == null || statusText == null || counterText == null
+                || titleText == null || statusLabel == null || counterText == null
                 || speedFill == null || accelerationFill == null || gripFill == null || brakingFill == null)
             {
                 Debug.LogError("GarageCollectionMenu üzerindeki Scene References ve Vehicle Card alanlarını kontrol et.", this);
@@ -172,7 +173,7 @@ namespace DriftGame.Frontend
             bool owned = collection.IsOwned(index);
             bool selected = index == collection.SelectedIndex;
             titleText.text = $"#{vehicle.CatalogNumber:000}  {vehicle.DisplayName}";
-            statusText.text = selected ? "GARAJINDA · SEÇİLİ" : owned ? "GARAJINDA" : "KİLİTLİ";
+            statusLabel.Show(selected ? VehicleStatus.Selected : owned ? VehicleStatus.Owned : VehicleStatus.Locked);
             if (selectButton != null)
                 selectButton.SetActive(owned && !selected);
 

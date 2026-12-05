@@ -13,7 +13,8 @@ namespace DriftGame.Frontend
         private void OnEnable() => Apply();
 
 #if UNITY_EDITOR
-        private void OnValidate() => Apply(); // Inspector'da anlık önizleme
+        private void Reset() => theme = UITheme.FindInEditor();
+        private void OnValidate() => Apply();
 #endif
 
         private void Apply()
