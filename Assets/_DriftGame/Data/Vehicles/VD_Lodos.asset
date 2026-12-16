@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9acc30502b2052d883bd99b833b3c837, type: 3}
+  m_Name: VD_Lodos
+  m_EditorClassIdentifier: DriftGame.Data::DriftGame.Data.VehicleDefinition
+  vehicleId: lodos
+  displayName: Lodos
+  catalogNumber: 4
+  ownedAtStart: 0
+  price: 1100
+  stageOnePrice: 350
+  stageTwoPrice: 700
+  speed: 72
+  acceleration: 79
+  grip: 74
+  braking: 71

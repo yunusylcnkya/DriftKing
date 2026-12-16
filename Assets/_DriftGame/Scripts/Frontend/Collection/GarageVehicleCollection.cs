@@ -13,10 +13,19 @@ namespace DriftGame.Frontend
         {
             public VehicleDefinition definition;
             public GameObject model;
+            public GameObject[] kits = Array.Empty<GameObject>();
+            [NonSerialized] public GameObject kitInstance;
+            [NonSerialized] public int previewLevel;
         }
 
         private const string SelectionKey = "DriftGame.Garage.SelectedVehicle";
         private const string OwnershipPrefix = "DriftGame.Garage.Owned.";
+
+        private const string BalanceKey = "DriftGame.Garage.Credits";
+        private const string LevelPrefix = "DriftGame.Garage.Level.";
+        private const string PurchasedPrefix = "DriftGame.Garage.PurchasedLevel.";
+        [SerializeField, Min(0)] private int initialCredits = 10000;
+        public int Credits => PlayerPrefs.GetInt(BalanceKey, initialCredits);
 
         [SerializeField] private Entry[] vehicles = Array.Empty<Entry>();
 
@@ -47,6 +56,12 @@ namespace DriftGame.Frontend
                     return false;
                 }
 
+                if (entry.kits == null || entry.kits.Length > 2 || Array.Exists(entry.kits, kit => kit == null))
+                {
+                    Debug.LogError($"Eksik veya geçersiz mod: {entry.definition.VehicleId}", this);
+                    return false;
+                }
+
                 if (!ids.Add(entry.definition.VehicleId) || !models.Add(entry.model))
                 {
                     Debug.LogError($"Koleksiyonda aynı araç kimliği veya sahne modeli iki kez kullanılmış: {entry.definition.VehicleId}", this);
@@ -55,6 +70,11 @@ namespace DriftGame.Frontend
             }
 
             bool changed = false;
+            if (!PlayerPrefs.HasKey(BalanceKey))
+            {
+                PlayerPrefs.SetInt(BalanceKey, initialCredits);
+                changed = true;
+            }
             int firstOwned = -1;
             string savedId = PlayerPrefs.GetString(SelectionKey, string.Empty);
             for (int i = 0; i < Count; i++)
@@ -103,6 +123,70 @@ namespace DriftGame.Frontend
             return PlayerPrefs.GetInt(OwnershipPrefix + DefinitionAt(index).VehicleId, 0) == 1;
         }
 
+        public bool TryBuy(int index)
+        {
+            if (!IsReady || index < 0 || index >= Count || IsOwned(index))
+                return false;
+
+            VehicleDefinition vehicle = DefinitionAt(index);
+            int balance = Credits;
+            if (vehicle.Price <= 0 || vehicle.Price > balance)
+                return false;
+
+            PlayerPrefs.SetInt(BalanceKey, balance - vehicle.Price);
+            PlayerPrefs.SetInt(OwnershipPrefix + vehicle.VehicleId, 1);
+            Select(index);
+            return true;
+        }
+
+        public int KitCount(int index) => vehicles[index].kits.Length;
+
+        public int PurchasedLevel(int index) => IsOwned(index)
+            ? Mathf.Clamp(PlayerPrefs.GetInt(PurchasedPrefix + DefinitionAt(index).VehicleId, 0), 0, KitCount(index))
+            : 0;
+
+        // Legacy saves stored a free visual preference, not proof of purchase.
+        public int Level(int index) =>
+            Mathf.Clamp(PlayerPrefs.GetInt(LevelPrefix + DefinitionAt(index).VehicleId, 0), 0, PurchasedLevel(index));
+
+        public VehicleDefinition.Ratings RatingsAt(int index) => DefinitionAt(index).RatingsAt(Level(index));
+
+        private bool CanModify(int index) =>
+            IsReady && index >= 0 && index < Count && IsOwned(index);
+
+        public bool TryBuyUpgrade(int index, int level)
+        {
+            if (!CanModify(index) || level != PurchasedLevel(index) + 1 || level > KitCount(index))
+                return false;
+
+            VehicleDefinition vehicle = DefinitionAt(index);
+            int cost = vehicle.UpgradePrice(level);
+            int balance = Credits;
+            if (cost <= 0 || cost > balance)
+                return false;
+
+            PlayerPrefs.SetInt(BalanceKey, balance - cost);
+            PlayerPrefs.SetInt(PurchasedPrefix + vehicle.VehicleId, level);
+            Equip(index, level);
+            return true;
+        }
+
+        public bool TryEquip(int index, int level)
+        {
+            if (!CanModify(index) || level < 0 || level > PurchasedLevel(index))
+                return false;
+
+            Equip(index, level);
+            return true;
+        }
+
+        private void Equip(int index, int level)
+        {
+            PlayerPrefs.SetInt(LevelPrefix + DefinitionAt(index).VehicleId, level);
+            PlayerPrefs.Save();
+            ShowPreview(index);
+        }
+
         public void Select(int index)
         {
             if (!IsReady || index < 0 || index >= Count || !IsOwned(index) || index == SelectedIndex)
@@ -114,13 +198,27 @@ namespace DriftGame.Frontend
         }
 
         // An empty filter uses -1 to clear the display until the next preview.
-        public void ShowPreview(int index)
+        public void ShowPreview(int index, int? preview = null)
         {
             for (int i = 0; i < Count; i++)
             {
-                GameObject model = vehicles[i].model;
-                if (model != null && model.activeSelf != (i == index))
-                    model.SetActive(i == index);
+                Entry entry = vehicles[i];
+                int level = i == index ? Level(i) : 0;
+                if (i == index && preview.HasValue && IsOwned(i))
+                    level = Mathf.Clamp(preview.Value, 0, Mathf.Min(KitCount(i), PurchasedLevel(i) + 1));
+                if (level != entry.previewLevel)
+                {
+                    if (entry.kitInstance != null)
+                    {
+                        entry.kitInstance.SetActive(false);
+                        Destroy(entry.kitInstance);
+                        entry.kitInstance = null;
+                    }
+                    if (level > 0)
+                        entry.kitInstance = Instantiate(entry.kits[level - 1], entry.model.transform.parent, false);
+                    entry.previewLevel = level;
+                }
+                entry.model.SetActive(i == index && level == 0);
             }
         }
     }
